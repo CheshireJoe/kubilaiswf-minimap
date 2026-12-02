@@ -91,7 +91,7 @@ impl Minimap {
             trail: VecDeque::new(),
             trail_space: 0,
             visible: true,
-            zoom: 1,
+            zoom: 2,
             alpha: 0.0,
             facing_yaw: None,
         }
